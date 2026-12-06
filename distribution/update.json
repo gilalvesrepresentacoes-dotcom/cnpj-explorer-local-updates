@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "version": "1.3.0",
+  "version": "1.3.1",
   "minimum_bootstrap": "1.2.0",
   "data_format": "sqlite-v1-accounts-v2",
   "runtime": "electron45-python313-win-x64",
   "notes": [
-    "Adiciona a Central de Leads local: abre XLSX/CSV, organiza telefones e sugere DDD pela cidade para confirmação.",
-    "Compara até duas planilhas e mostra duplicidades e conflitos antes de manter, escolher um contato ou mesclar os dados.",
-    "Exporta novos arquivos XLSX com abas Contatos, Duplicidades e Pendências ou relatórios CSV, preservando os arquivos originais.",
-    "Pesquisa gratuita por contato: base CNPJ local, consulta individual consentida à BrasilAPI e buscas assistidas no Google e Instagram.",
-    "Permite aprovar complementos com fonte e data para novas colunas de exportação, preservando originais; sem provedores pagos nem envio de planilhas."
+    "Amplia a organização das planilhas na exportação CNPJ e na Central de Leads, preservando os arquivos originais.",
+    "Permite reordenar as colunas e combinar até quatro classificações, cada uma crescente ou decrescente, inclusive por campos não exportados.",
+    "Acrescenta abas por UF, cidade ou bairro no XLSX, mantendo o resultado completo e os relatórios de duplicidades e pendências.",
+    "Oferece cabeçalho fixo e destacado, autofiltros e larguras ajustadas no Excel, com valores como texto e sem executar fórmulas.",
+    "Mantém exportação de todo o resultado ou do recorte filtrado e avisa que CSV não oferece abas nem formatação; máximo de 100 grupos extras por arquivo."
   ],
-  "manifest_sha256": "42adec6623ad46c9814ba7a4725fe7921801331268c53bfd25345953992b5220",
+  "manifest_sha256": "e847edc5d53522cd6bcf2434a7665fd62b96cca3a960377227999eb4f271463c",
   "payload": {
     "name": "cnpj-explorer-update.zip",
-    "size": 237308,
-    "sha256": "e220920c8463d14425f2812c42da1e491b856c47a0ecc62155ea571d91f624c1"
+    "size": 247820,
+    "sha256": "99b1939fc8c1667a6e1fd3299d5236bc19d77e17293ebf826bd5e79441fdf9f8"
   }
 }
