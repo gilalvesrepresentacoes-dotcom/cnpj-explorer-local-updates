@@ -1,18 +1,20 @@
 {
   "schema": 1,
-  "version": "1.2.23",
+  "version": "1.3.0",
   "minimum_bootstrap": "1.2.0",
   "data_format": "sqlite-v1-accounts-v2",
   "runtime": "electron45-python313-win-x64",
   "notes": [
-    "Coloca a caixa de seleção abaixo do nome de cada campo na escolha de colunas para a planilha.",
-    "Mantém a lista ampliada, com rolagem própria e botões de confirmação visíveis.",
-    "Permite marcar ou desmarcar clicando no nome ou na caixa, preservando as colunas e a ordenação já lembradas."
+    "Adiciona a Central de Leads local: abre XLSX/CSV, organiza telefones e sugere DDD pela cidade para confirmação.",
+    "Compara até duas planilhas e mostra duplicidades e conflitos antes de manter, escolher um contato ou mesclar os dados.",
+    "Exporta novos arquivos XLSX com abas Contatos, Duplicidades e Pendências ou relatórios CSV, preservando os arquivos originais.",
+    "Pesquisa gratuita por contato: base CNPJ local, consulta individual consentida à BrasilAPI e buscas assistidas no Google e Instagram.",
+    "Permite aprovar complementos com fonte e data para novas colunas de exportação, preservando originais; sem provedores pagos nem envio de planilhas."
   ],
-  "manifest_sha256": "3c6b44ed3734dd7fe38650e2a7f622b39a168594974b282ac07bf7b0e7050c64",
+  "manifest_sha256": "42adec6623ad46c9814ba7a4725fe7921801331268c53bfd25345953992b5220",
   "payload": {
     "name": "cnpj-explorer-update.zip",
-    "size": 157214,
-    "sha256": "8b4c2ad116260d48bafe1e2d074751738a222b9c2f432cc0a781e6ebd03b1fe2"
+    "size": 237308,
+    "sha256": "e220920c8463d14425f2812c42da1e491b856c47a0ecc62155ea571d91f624c1"
   }
 }
