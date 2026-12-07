@@ -1,20 +1,19 @@
 {
   "schema": 1,
-  "version": "1.3.4",
+  "version": "1.3.5",
   "minimum_bootstrap": "1.2.0",
   "data_format": "sqlite-v1-accounts-v2",
   "runtime": "electron45-python313-win-x64",
   "notes": [
-    "Adiciona seleção individual e uma caixa no topo para selecionar todos os contatos filtrados, inclusive em outras páginas.",
-    "Permite marcar os telefones organizados como corrigidos em lote, sem alterar seus números nem os arquivos originais.",
-    "Mantém pendentes os contatos sem telefone completo válido com DDD e informa quantos não puderam ser confirmados.",
-    "Mostra Corrigido após conferência manual, preserva a seleção ao paginar e limpa a seleção ao mudar filtros ou dados.",
-    "Registra a conferência na exportação e mantém a auditoria, sem criar novas mesclagens apenas pela confirmação em lote."
+    "Remove prefixos numéricos separados por espaço antes do nome na Central de Leads, incluindo códigos com pontos, barras e traços.",
+    "Mostra e exporta o nome limpo, mantendo o conteúdo original nas colunas Dado e o registro da limpeza em Alterações.",
+    "Aplica a limpeza também aos contatos já carregados, preservando telefones, conferências, pesquisas e decisões de duplicidade.",
+    "Não remove números no meio ou no final do nome, nem transforma essa limpeza em confirmação de telefone ou nova mesclagem de contatos já carregados."
   ],
-  "manifest_sha256": "99bd9828a3b65d1274023b9a9b14e9f6b482f61177549c8891a6f72e0c87bbcd",
+  "manifest_sha256": "255c9b1c68bbdbcbe1ce7506e24f3b7de7c0d55f94cb095194b9550c25e71e98",
   "payload": {
     "name": "cnpj-explorer-update.zip",
-    "size": 253755,
-    "sha256": "eaacb4941e52844830515feb093d761b0182e35087e32ecae71ec1ffec8a4b6d"
+    "size": 254331,
+    "sha256": "2d5f1a5af4012b71db480e13e58e99077cb88e35343053a94ed58985d592fdd0"
   }
 }
