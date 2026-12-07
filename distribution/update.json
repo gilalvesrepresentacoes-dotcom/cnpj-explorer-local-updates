@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "version": "1.3.1",
+  "version": "1.3.2",
   "minimum_bootstrap": "1.2.0",
   "data_format": "sqlite-v1-accounts-v2",
   "runtime": "electron45-python313-win-x64",
   "notes": [
-    "Amplia a organização das planilhas na exportação CNPJ e na Central de Leads, preservando os arquivos originais.",
-    "Permite reordenar as colunas e combinar até quatro classificações, cada uma crescente ou decrescente, inclusive por campos não exportados.",
-    "Acrescenta abas por UF, cidade ou bairro no XLSX, mantendo o resultado completo e os relatórios de duplicidades e pendências.",
-    "Oferece cabeçalho fixo e destacado, autofiltros e larguras ajustadas no Excel, com valores como texto e sem executar fórmulas.",
-    "Mantém exportação de todo o resultado ou do recorte filtrado e avisa que CSV não oferece abas nem formatação; máximo de 100 grupos extras por arquivo."
+    "Simplifica a Central de Leads: resultado em destaque e ajustes de leitura, revisão e planilha disponíveis sob demanda, sem etapas numeradas.",
+    "Adiciona seleção de até 10 planilhas por operação, com reconhecimento de cabeçalhos em português e inglês e organização automática, dentro do limite de 10.000 contatos combinados.",
+    "Consolida apenas repetições seguras e preserva casos duvidosos, com detalhes e histórico das decisões na aba Duplicidades.",
+    "Permite escolher pasta e nome com Salvar como no Windows; nunca sobrescreve arquivos originais nem saídas existentes.",
+    "Mantém filtros, pesquisa opcional, correção de telefones, revisão de conflitos e personalização de colunas, classificações e abas do Excel."
   ],
-  "manifest_sha256": "e847edc5d53522cd6bcf2434a7665fd62b96cca3a960377227999eb4f271463c",
+  "manifest_sha256": "13ea2bd850d2ed18b14242a47b799a61e4ec9530239e86faf3a80b0d2fe63fe5",
   "payload": {
     "name": "cnpj-explorer-update.zip",
-    "size": 247820,
-    "sha256": "99b1939fc8c1667a6e1fd3299d5236bc19d77e17293ebf826bd5e79441fdf9f8"
+    "size": 250167,
+    "sha256": "ff9a5eff8c6c836ae1938bd697ef4908e4b6f340166e6975640e9c6293479141"
   }
 }
