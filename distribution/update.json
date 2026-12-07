@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "version": "1.3.2",
+  "version": "1.3.3",
   "minimum_bootstrap": "1.2.0",
   "data_format": "sqlite-v1-accounts-v2",
   "runtime": "electron45-python313-win-x64",
   "notes": [
-    "Simplifica a Central de Leads: resultado em destaque e ajustes de leitura, revisão e planilha disponíveis sob demanda, sem etapas numeradas.",
-    "Adiciona seleção de até 10 planilhas por operação, com reconhecimento de cabeçalhos em português e inglês e organização automática, dentro do limite de 10.000 contatos combinados.",
-    "Consolida apenas repetições seguras e preserva casos duvidosos, com detalhes e histórico das decisões na aba Duplicidades.",
-    "Permite escolher pasta e nome com Salvar como no Windows; nunca sobrescreve arquivos originais nem saídas existentes.",
-    "Mantém filtros, pesquisa opcional, correção de telefones, revisão de conflitos e personalização de colunas, classificações e abas do Excel."
+    "Remove o bloqueio de importação quando um grupo por nome ou telefone ultrapassa 100 contatos, mantendo o limite total de 10.000 linhas.",
+    "Exibe os integrantes de grupos grandes e as opções de campos conflitantes em páginas de 50, sem descartar registros nem valores.",
+    "Identifica o nome ou telefone de referência do grupo e mantém a linha principal e as escolhas ao navegar entre páginas.",
+    "Preserva os casos duvidosos até uma decisão manual; nomes iguais, sozinhos, nunca provocam exclusão automática.",
+    "Mantém a auditoria completa, a exportação em uma planilha e a proteção dos arquivos originais."
   ],
-  "manifest_sha256": "13ea2bd850d2ed18b14242a47b799a61e4ec9530239e86faf3a80b0d2fe63fe5",
+  "manifest_sha256": "caddcac29373c4fda0cb5379688fccc2c3f11edaa9303dfa3618cd770f8503b5",
   "payload": {
     "name": "cnpj-explorer-update.zip",
-    "size": 250167,
-    "sha256": "ff9a5eff8c6c836ae1938bd697ef4908e4b6f340166e6975640e9c6293479141"
+    "size": 250892,
+    "sha256": "f623d983513cd5e55dc2bfb76686509a8a21aa7ae80489042a461f108a307065"
   }
 }
