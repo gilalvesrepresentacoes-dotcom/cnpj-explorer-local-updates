@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "version": "1.3.5",
+  "version": "1.3.6",
   "minimum_bootstrap": "1.2.0",
   "data_format": "sqlite-v1-accounts-v2",
   "runtime": "electron45-python313-win-x64",
   "notes": [
-    "Remove prefixos numéricos separados por espaço antes do nome na Central de Leads, incluindo códigos com pontos, barras e traços.",
-    "Mostra e exporta o nome limpo, mantendo o conteúdo original nas colunas Dado e o registro da limpeza em Alterações.",
-    "Aplica a limpeza também aos contatos já carregados, preservando telefones, conferências, pesquisas e decisões de duplicidade.",
-    "Não remove números no meio ou no final do nome, nem transforma essa limpeza em confirmação de telefone ou nova mesclagem de contatos já carregados."
+    "Adiciona as opções Excluir uma e Excluir todas na tela de revisão de duplicidades da Central de Leads.",
+    "Pede confirmação explícita antes de excluir uma linha ou todas as linhas do grupo.",
+    "Preserva os arquivos originais e permite rever a decisão depois na própria aba Para revisar.",
+    "Registra as linhas excluídas na aba de auditoria Duplicidades ao exportar."
   ],
-  "manifest_sha256": "255c9b1c68bbdbcbe1ce7506e24f3b7de7c0d55f94cb095194b9550c25e71e98",
+  "manifest_sha256": "35bb1b57f5cd7b8b38db399fa1d3c5e0503397a89e2df596fc568eed9ec3cd48",
   "payload": {
     "name": "cnpj-explorer-update.zip",
-    "size": 254331,
-    "sha256": "2d5f1a5af4012b71db480e13e58e99077cb88e35343053a94ed58985d592fdd0"
+    "size": 255136,
+    "sha256": "a411aa1bbf4bad3d76afdab2404c223c58075d4c75335a83782aca5fcde5708b"
   }
 }
