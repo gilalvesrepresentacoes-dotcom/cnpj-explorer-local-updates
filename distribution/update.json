@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "version": "1.3.6",
+  "version": "1.3.7",
   "minimum_bootstrap": "1.2.0",
   "data_format": "sqlite-v1-accounts-v2",
   "runtime": "electron45-python313-win-x64",
   "notes": [
-    "Adiciona as opções Excluir uma e Excluir todas na tela de revisão de duplicidades da Central de Leads.",
-    "Pede confirmação explícita antes de excluir uma linha ou todas as linhas do grupo.",
-    "Preserva os arquivos originais e permite rever a decisão depois na própria aba Para revisar.",
-    "Registra as linhas excluídas na aba de auditoria Duplicidades ao exportar."
+    "Torna a busca da Central de Leads precisa em todas as planilhas carregadas para nomes, telefones e partes digitadas.",
+    "Encontra partes de telefone (como 98654426) mesmo em linhas pendentes, com ou sem hífen, espaços, parênteses, DDD, +55 ou 9º dígito, e também em colunas extras.",
+    "Aceita partes de nome em qualquer ordem (como nome e sobrenome separados) e combinação de nome com parte do telefone, sem misturar dígitos entre campos diferentes.",
+    "Exibe o telefone original na coluna Telefone quando o contato estiver pendente de revisão."
   ],
-  "manifest_sha256": "35bb1b57f5cd7b8b38db399fa1d3c5e0503397a89e2df596fc568eed9ec3cd48",
+  "manifest_sha256": "8a8c4ca9ba05867d6e552d44eddfee123803413e1ea4d39f5154fdf0034530be",
   "payload": {
     "name": "cnpj-explorer-update.zip",
-    "size": 255136,
-    "sha256": "a411aa1bbf4bad3d76afdab2404c223c58075d4c75335a83782aca5fcde5708b"
+    "size": 256247,
+    "sha256": "804d2f8f3ffe11b297bf777ab4f99a8a541d7fa3c6ea6ceb56d4120ec3bf3ca2"
   }
 }
