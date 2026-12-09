@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "1.3.9",
+  "version": "1.3.10",
   "minimum_bootstrap": "1.2.0",
   "data_format": "sqlite-v1-accounts-v2",
   "runtime": "electron45-python313-win-x64",
   "notes": [
-    "Alinha a caixa de seleção superior na mesma vertical das caixas das planilhas carregadas e suaviza a escrita do cabeçalho.",
-    "Analisa automaticamente os grupos da aba Mesmo nome, classificando sugestões seguras versus casos para conferir (CNPJ, cidade ou UF diferentes).",
-    "Permite aprovar individualmente ou em lote a mesclagem de repetições de nome para completar dados faltantes e remover linhas incompletas, além de escolher manter separadas ou excluir."
+    "Combina automaticamente colunas separadas de DDD e telefone (como DDD 1 + TELEFONE 1 e DDD 2 + TELEFONE 2) antes de normalizar, respeitando o DDD original, o 9º dígito existente, zero inicial e o limite máximo de 11 dígitos para celular.",
+    "Evita mapear automaticamente colunas que não são telefone (como CEP, CNPJ, CPF, FAX ou DDD isolado) para impedir números falsos ou texto misturado.",
+    "Exporta por padrão apenas os dados tratados e todas as informações disponíveis únicas (CNPJ, Nome, Telefone organizado, E-mail, Endereço, Bairro, Cidade, UF, CEP, Complemento etc.), com cabeçalhos limpos e sem colunas antigas repetidas ou de comparação."
   ],
-  "manifest_sha256": "25df7f0e8febb36155814cc3e533866e73a826eefc362c5b6a4a7e15e2e0c967",
+  "manifest_sha256": "caa4138d89cad22dce1a7d00ce726fd0f6193f20e0d9fec63af565a9d8db9ee8",
   "payload": {
     "name": "cnpj-explorer-update.zip",
-    "size": 260148,
-    "sha256": "2a82730286ce0b6b8c5dbab018c447071770043642cfd26ebbf57a3eef9a3980"
+    "size": 261401,
+    "sha256": "ed64b0421a9807da199b6ea053f1378aee858d2cca0dd76234637ebf12eef9ff"
   }
 }
