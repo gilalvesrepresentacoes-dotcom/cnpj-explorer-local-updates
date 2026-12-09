@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "1.3.8",
+  "version": "1.3.9",
   "minimum_bootstrap": "1.2.0",
   "data_format": "sqlite-v1-accounts-v2",
   "runtime": "electron45-python313-win-x64",
   "notes": [
-    "Adiciona caixa de seleção acima das planilhas carregadas na Central de Leads para trabalhar com uma, várias ou todas as planilhas selecionadas.",
-    "Mantém até 10 planilhas carregadas na lista enquanto contatos, revisão de duplicidades, busca, contadores e exportação usam somente as planilhas marcadas.",
-    "Preserva a seleção de planilhas ao reiniciar o aplicativo e pede confirmação antes de trocar a seleção quando há alterações manuais."
+    "Alinha a caixa de seleção superior na mesma vertical das caixas das planilhas carregadas e suaviza a escrita do cabeçalho.",
+    "Analisa automaticamente os grupos da aba Mesmo nome, classificando sugestões seguras versus casos para conferir (CNPJ, cidade ou UF diferentes).",
+    "Permite aprovar individualmente ou em lote a mesclagem de repetições de nome para completar dados faltantes e remover linhas incompletas, além de escolher manter separadas ou excluir."
   ],
-  "manifest_sha256": "0ecb095d7134a15da76a7538da968e26bc9cb7fa1fafa66fb4fe61c6252b6d0b",
+  "manifest_sha256": "25df7f0e8febb36155814cc3e533866e73a826eefc362c5b6a4a7e15e2e0c967",
   "payload": {
     "name": "cnpj-explorer-update.zip",
-    "size": 257201,
-    "sha256": "9976bf7c07000de269b5579c92f905ac2eaf369dd3137504409b3905fb2ae0d1"
+    "size": 260148,
+    "sha256": "2a82730286ce0b6b8c5dbab018c447071770043642cfd26ebbf57a3eef9a3980"
   }
 }
