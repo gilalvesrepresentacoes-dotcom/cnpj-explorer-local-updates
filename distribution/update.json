@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "1.3.10",
+  "version": "1.3.11",
   "minimum_bootstrap": "1.2.0",
   "data_format": "sqlite-v1-accounts-v2",
   "runtime": "electron45-python313-win-x64",
   "notes": [
-    "Combina automaticamente colunas separadas de DDD e telefone (como DDD 1 + TELEFONE 1 e DDD 2 + TELEFONE 2) antes de normalizar, respeitando o DDD original, o 9º dígito existente, zero inicial e o limite máximo de 11 dígitos para celular.",
-    "Evita mapear automaticamente colunas que não são telefone (como CEP, CNPJ, CPF, FAX ou DDD isolado) para impedir números falsos ou texto misturado.",
-    "Exporta por padrão apenas os dados tratados e todas as informações disponíveis únicas (CNPJ, Nome, Telefone organizado, E-mail, Endereço, Bairro, Cidade, UF, CEP, Complemento etc.), com cabeçalhos limpos e sem colunas antigas repetidas ou de comparação."
+    "Corrige automaticamente planilhas já salvas na lista que tinham colunas não-telefone (como CEP, CNPJ ou endereço) marcadas como telefone ou DDD 1 + TELEFONE 1 separados, sem precisar retirar e readicionar.",
+    "Exporta por padrão somente os dados tratados e todas as informações úteis únicas em ordem limpa (Nome, Telefone organizado, CNPJ, CPF, Razão Social, Nome Fantasia, E-mail, Endereço completo com Número e Complemento, Bairro, Cidade, UF, CEP, CNAE e extras), removendo DDD FAX, FAX e colunas antigas de comparação.",
+    "Atualiza automaticamente a seleção padrão de colunas ao abrir ou trocar as planilhas selecionadas."
   ],
-  "manifest_sha256": "caa4138d89cad22dce1a7d00ce726fd0f6193f20e0d9fec63af565a9d8db9ee8",
+  "manifest_sha256": "0de4cdb8dde4a6a5f2cc44985014e5c923b977bd52ec931caade54a3ddafc868",
   "payload": {
     "name": "cnpj-explorer-update.zip",
-    "size": 261401,
-    "sha256": "ed64b0421a9807da199b6ea053f1378aee858d2cca0dd76234637ebf12eef9ff"
+    "size": 262063,
+    "sha256": "38599d1bda36e108d3ab7c825b9182f15d304400a4a4f0b4fa6486ca9c493338"
   }
 }
