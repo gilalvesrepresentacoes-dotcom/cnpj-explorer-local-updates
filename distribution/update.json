@@ -1,18 +1,17 @@
 {
   "schema": 1,
-  "version": "1.3.13",
+  "version": "1.3.14",
   "minimum_bootstrap": "1.2.0",
   "data_format": "sqlite-v1-accounts-v2",
   "runtime": "electron45-python313-win-x64",
   "notes": [
-    "A revisão automática agora mescla de uma vez grupos com telefone válido comum, mesmo quando as linhas têm conjuntos parciais de telefones; conflitos de CNPJ, cidade, UF e identidade continuam protegidos pelos critérios.",
-    "Trata nomes LEAD e LEAD seguidos de números como rótulos provisórios, escolhe um nome real e prefere esse registro ao classificar a linha mais completa.",
-    "Atualiza decisões automáticas já salvas para trocar o nome provisório pelo nome real, sem alterar arquivos originais ou decisões manuais."
+    "Ao exportar planilhas, cada telefone fica em sua própria coluna (Telefone 1, Telefone 2 e seguintes), sem descartar números que se repetem entre contatos.",
+    "As colunas de telefone permanecem alinhadas nas abas Contatos, Duplicidades, Pendências e nas abas opcionais por local."
   ],
-  "manifest_sha256": "d00b5804eb89849f3e711b36d08d80f13227d4c6a988947664c75c5c6c2b29e3",
+  "manifest_sha256": "2e90cc45b415729ce6b95d0048bbf7f72220b032045568f5684e1f0d4bee39a0",
   "payload": {
     "name": "cnpj-explorer-update.zip",
-    "size": 266026,
-    "sha256": "5bfc1ede9f41ea7a2b37bc2b246e6eb87b42f4190ad071a94e8b6b20299ad589"
+    "size": 266372,
+    "sha256": "94cbabd710a0c11a53fea9d1b71ee62d4df825e13d33dd59a88720693e996ebc"
   }
 }
