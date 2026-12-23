@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "1.3.11",
+  "version": "1.3.12",
   "minimum_bootstrap": "1.2.0",
   "data_format": "sqlite-v1-accounts-v2",
   "runtime": "electron45-python313-win-x64",
   "notes": [
-    "Corrige automaticamente planilhas já salvas na lista que tinham colunas não-telefone (como CEP, CNPJ ou endereço) marcadas como telefone ou DDD 1 + TELEFONE 1 separados, sem precisar retirar e readicionar.",
-    "Exporta por padrão somente os dados tratados e todas as informações úteis únicas em ordem limpa (Nome, Telefone organizado, CNPJ, CPF, Razão Social, Nome Fantasia, E-mail, Endereço completo com Número e Complemento, Bairro, Cidade, UF, CEP, CNAE e extras), removendo DDD FAX, FAX e colunas antigas de comparação.",
-    "Atualiza automaticamente a seleção padrão de colunas ao abrir ou trocar as planilhas selecionadas."
+    "Adiciona Revisão automática configurável na aba Para revisar, com prévia de grupos elegíveis e motivos que mantêm casos duvidosos para revisão manual.",
+    "Usa telefone válido comum, conjunto de telefones, nome normalizado, CNPJ válido e compatibilidade de cidade/UF como critérios configuráveis; não usa candidatos de pesquisa como prova de CNPJ.",
+    "Aplica somente decisões confirmadas, preserva a linha mais completa e combina os dados complementares e conflitos sem alterar fontes; duplicatas saem só do resultado, permanecem na auditoria e podem ser revertidas."
   ],
-  "manifest_sha256": "0de4cdb8dde4a6a5f2cc44985014e5c923b977bd52ec931caade54a3ddafc868",
+  "manifest_sha256": "09f2e2ac38cac24343c5bb3be40d54fc172a898301ab0028c8942fb84bdd7e26",
   "payload": {
     "name": "cnpj-explorer-update.zip",
-    "size": 262063,
-    "sha256": "38599d1bda36e108d3ab7c825b9182f15d304400a4a4f0b4fa6486ca9c493338"
+    "size": 265434,
+    "sha256": "19308b49149a09a679beb84a86c625304f62216c97df2023aa900fe36ff1b5b3"
   }
 }
